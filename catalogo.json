@@ -51,7 +51,15 @@
         }
       ],
       "donations": [],
-      "updates": []
+      "updates": [],
+      "is_fangame": true,
+      "fan_game": {
+        "original_work": "Poppy Playtime",
+        "original_developer": "Mob Entertainment",
+        "rights_holder": "Mob Entertainment",
+        "rights_notice": "Identify the original IP owner and state that the project is unofficial. Check the linked policy before distribution.",
+        "source_url": "https://www.mobentertainment.com/fan-content"
+        }
     }
   ]
 }
