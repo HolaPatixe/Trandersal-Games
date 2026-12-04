@@ -7,75 +7,94 @@ const statusLabels = {
   beta: "Beta",
   coming_soon: "Próximamente",
   "coming-soon": "Próximamente",
-  development: "En desarrollo"
+  development: "En desarrollo",
+  in_development: "En desarrollo",
+  updating: "Actualizando",
+  maintenance: "Mantenimiento",
+  unavailable: "No disponible"
 };
 
 function textValue(value, fallback = "") {
   return typeof value === "string" ? value : fallback;
 }
 
-function createCard(game) {
+function firstText(game, keys, fallback = "") {
+  for (const key of keys) {
+    if (typeof game[key] === "string" && game[key].trim()) return game[key].trim();
+  }
+  return fallback;
+}
+
+function normalizeGame(game) {
+  return {
+    title: firstText(game, ["title", "nombre"], "Proyecto sin título"),
+    shortTitle: firstText(game, ["shortTitle", "short_title"], ""),
+    description: firstText(game, ["description", "descripcion"], "Más información próximamente."),
+    status: firstText(game, ["status", "estado"], "coming_soon").toLowerCase(),
+    image: firstText(game, ["image", "portada", "cover"], ""),
+    url: firstText(game, ["url", "enlace_distribucion", "distribution_url"], ""),
+    release: firstText(game, ["release", "fecha_lanzamiento", "version", "genero"], "")
+  };
+}
+
+function addPlaceholder(container, title) {
+  const placeholder = document.createElement("div");
+  placeholder.className = "art-placeholder";
+  placeholder.textContent = title || "TRANSDERSAL";
+  container.appendChild(placeholder);
+}
+
+function createCard(rawGame) {
+  const game = normalizeGame(rawGame);
   const article = document.createElement("article");
   article.className = "game-card";
 
   const art = document.createElement("div");
   art.className = "game-art";
-
-  if (game.portada) {
+  if (game.image) {
     const img = document.createElement("img");
-    img.src = game.portada;
-    img.alt = `Portada de ${textValue(game.nombre, "juego")}`;
+    img.src = game.image;
+    img.alt = `Portada de ${game.title}`;
     img.loading = "lazy";
     img.onerror = () => {
       img.remove();
-      addPlaceholder(art, game.nombre);
+      addPlaceholder(art, game.shortTitle || game.title);
     };
     art.appendChild(img);
   } else {
-    addPlaceholder(art, game.nombre);
+    addPlaceholder(art, game.shortTitle || game.title);
   }
 
-  const status = textValue(game.estado, "coming_soon").toLowerCase();
   const badge = document.createElement("span");
-  badge.className = `status ${status.replaceAll("_", "-")}`;
-  badge.textContent = statusLabels[status] || "En desarrollo";
+  badge.className = `status ${game.status.replace(/[^a-z0-9_-]/g, "-").replaceAll("_", "-")}`;
+  badge.textContent = statusLabels[game.status] || "En desarrollo";
   art.appendChild(badge);
 
   const body = document.createElement("div");
   body.className = "card-body";
-
   const title = document.createElement("h3");
-  title.textContent = textValue(game.nombre, "Proyecto sin título");
-
+  title.textContent = game.title;
   const description = document.createElement("p");
-  description.textContent = textValue(game.descripcion, "Más información próximamente.");
+  description.textContent = game.description;
 
   const bottom = document.createElement("div");
   bottom.className = "card-bottom";
-
   const metadata = document.createElement("span");
   metadata.className = "release-date";
-  const version = game.version ? `v${game.version}` : "";
-  const genre = textValue(game.genero, "");
-  metadata.textContent = [version, genre].filter(Boolean).join(" · ") || (game.fecha_lanzamiento || "");
+  metadata.textContent = game.release;
 
   const link = document.createElement("a");
   link.className = "details-link";
-
-  if (status === "available" || status === "released") {
-    link.textContent = "Descargar ›";
-    link.href = textValue(game.enlace_distribucion, "#");
+  const canDownload = ["available", "released"].includes(game.status) && game.url;
+  link.textContent = canDownload ? "Descargar ›" : (game.status === "coming_soon" || game.status === "coming-soon" ? "Próximamente" : "Más información ›");
+  if (game.url) {
+    link.href = game.url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
   } else {
-    link.textContent = "Más información ›";
-    link.href = textValue(game.enlace_distribucion, "#");
-  }
-
-  if (link.href === "#") {
+    link.href = "#";
     link.setAttribute("aria-disabled", "true");
     link.addEventListener("click", event => event.preventDefault());
-  } else {
-    link.target = "_blank";
-    link.rel = "noreferrer";
   }
 
   bottom.append(metadata, link);
@@ -84,22 +103,18 @@ function createCard(game) {
   return article;
 }
 
-function addPlaceholder(container, title) {
-  const placeholder = document.createElement("div");
-  placeholder.className = "art-placeholder";
-  placeholder.textContent = textValue(title, "TRANSDERSAL");
-  container.appendChild(placeholder);
-}
-
 async function loadCatalog() {
   try {
     const response = await fetch(`catalogo.json?v=${Date.now()}`, { cache: "no-store" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
-    const games = data.juegos;
+    const games = Array.isArray(data.games) ? data.games : data.juegos;
 
     if (!Array.isArray(games) || games.length === 0) {
-      grid.innerHTML = '<p class="empty">Todavía no hay juegos en el catálogo.</p>';
+      grid.replaceChildren(Object.assign(document.createElement("p"), {
+        className: "empty",
+        textContent: "Todavía no hay proyectos en el catálogo."
+      }));
       count.textContent = "0 proyectos";
       return;
     }
@@ -108,7 +123,10 @@ async function loadCatalog() {
     count.textContent = `${games.length} proyecto${games.length === 1 ? "" : "s"}`;
   } catch (error) {
     console.error("No se pudo cargar catalogo.json:", error);
-    grid.innerHTML = '<p class="empty">No se pudo cargar el catálogo. Comprueba que catalogo.json esté junto a index.html y que contenga un arreglo llamado "juegos".</p>';
+    const notice = document.createElement("p");
+    notice.className = "empty";
+    notice.textContent = "No se pudo cargar el catálogo. Inténtalo de nuevo más tarde.";
+    grid.replaceChildren(notice);
     count.textContent = "Catálogo no disponible";
   }
 }
