@@ -48,7 +48,12 @@
       "launcherUnavailable": "Launcher no conectado",
       "launcherNoReply": "La interfaz nativa todavia esta iniciando.",
       "installFailed": "No se pudo instalar",
-      "launchFailed": "No se pudo iniciar el juego."
+      "launchFailed": "No se pudo iniciar el juego.",
+      "replaceInstallNotice": "La instalacion actual se conserva durante la descarga y solo se reemplaza cuando la nueva version esta verificada.",
+      "galleryPrevious": "Imagen o video anterior",
+      "galleryNext": "Imagen o video siguiente",
+      "galleryVideo": "Video",
+      "updateGame": "Actualizar juego"
     },
     "en": {
       "descriptionTab": "Description",
@@ -97,7 +102,12 @@
       "launcherUnavailable": "Launcher not connected",
       "launcherNoReply": "The native interface is still starting.",
       "installFailed": "Installation failed",
-      "launchFailed": "Could not launch the game."
+      "launchFailed": "Could not launch the game.",
+      "replaceInstallNotice": "The current installation stays in place during download and is replaced only after the new version is verified.",
+      "galleryPrevious": "Previous image or video",
+      "galleryNext": "Next image or video",
+      "galleryVideo": "Video",
+      "updateGame": "Update game"
     },
     "pt": {
       "gameInformation": "Informações do jogo",
@@ -146,7 +156,12 @@
       "rightsHolder": "Titular dos direitos",
       "rightsNotice": "Aviso de direitos",
       "officialSource": "Fonte oficial",
-      "fanMadeNotice": "Projeto de fas nao oficial, sem afiliacao ou aprovacao do titular dos direitos."
+      "fanMadeNotice": "Projeto de fas nao oficial, sem afiliacao ou aprovacao do titular dos direitos.",
+      "replaceInstallNotice": "A instalacao atual sera mantida durante o download e substituida somente depois que a nova versao for verificada.",
+      "galleryPrevious": "Imagem ou video anterior",
+      "galleryNext": "Proxima imagem ou video",
+      "galleryVideo": "Video",
+      "updateGame": "Atualizar jogo"
     },
     "fr": {
       "gameInformation": "Informations sur le jeu",
@@ -195,7 +210,12 @@
       "rightsHolder": "Titulaire des droits",
       "rightsNotice": "Avis sur les droits",
       "officialSource": "Source officielle",
-      "fanMadeNotice": "Projet de fans non officiel, sans affiliation ni approbation du titulaire des droits."
+      "fanMadeNotice": "Projet de fans non officiel, sans affiliation ni approbation du titulaire des droits.",
+      "replaceInstallNotice": "L?installation actuelle est conservee pendant le telechargement et remplacee uniquement apres verification de la nouvelle version.",
+      "galleryPrevious": "Media precedent",
+      "galleryNext": "Media suivant",
+      "galleryVideo": "Video",
+      "updateGame": "Mettre a jour le jeu"
     },
     "de": {
       "gameInformation": "Spielinformationen",
@@ -244,7 +264,12 @@
       "rightsHolder": "Rechteinhaber",
       "rightsNotice": "Rechtehinweis",
       "officialSource": "Offizielle Quelle",
-      "fanMadeNotice": "Inoffizielles Fanprojekt ohne Verbindung oder Billigung durch den Rechteinhaber."
+      "fanMadeNotice": "Inoffizielles Fanprojekt ohne Verbindung oder Billigung durch den Rechteinhaber.",
+      "replaceInstallNotice": "Die aktuelle Installation bleibt waehrend des Downloads erhalten und wird erst nach Pruefung der neuen Version ersetzt.",
+      "galleryPrevious": "Vorheriges Medium",
+      "galleryNext": "Naechstes Medium",
+      "galleryVideo": "Video",
+      "updateGame": "Spiel aktualisieren"
     },
     "it": {
       "gameInformation": "Informazioni sul gioco",
@@ -293,7 +318,12 @@
       "rightsHolder": "Titolare dei diritti",
       "rightsNotice": "Avviso sui diritti",
       "officialSource": "Fonte ufficiale",
-      "fanMadeNotice": "Progetto fan non ufficiale, senza affiliazione o approvazione del titolare dei diritti."
+      "fanMadeNotice": "Progetto fan non ufficiale, senza affiliazione o approvazione del titolare dei diritti.",
+      "replaceInstallNotice": "L?installazione attuale resta disponibile durante il download e viene sostituita solo dopo la verifica della nuova versione.",
+      "galleryPrevious": "Contenuto precedente",
+      "galleryNext": "Contenuto successivo",
+      "galleryVideo": "Video",
+      "updateGame": "Aggiorna gioco"
     },
     "nl": {
       "gameInformation": "Spelinformatie",
@@ -342,7 +372,12 @@
       "rightsHolder": "Rechthebbende",
       "rightsNotice": "Rechtenverklaring",
       "officialSource": "Officiele bron",
-      "fanMadeNotice": "Onofficieel fanproject, zonder band met of goedkeuring van de rechthebbende."
+      "fanMadeNotice": "Onofficieel fanproject, zonder band met of goedkeuring van de rechthebbende.",
+      "replaceInstallNotice": "De huidige installatie blijft behouden tijdens het downloaden en wordt pas vervangen nadat de nieuwe versie is gecontroleerd.",
+      "galleryPrevious": "Vorig item",
+      "galleryNext": "Volgend item",
+      "galleryVideo": "Video",
+      "updateGame": "Game bijwerken"
     },
     "pl": {
       "gameInformation": "Informacje o grze",
@@ -391,7 +426,12 @@
       "rightsHolder": "Wlasciciel praw",
       "rightsNotice": "Informacja o prawach",
       "officialSource": "Oficjalne zrodlo",
-      "fanMadeNotice": "Nieoficjalny projekt fanowski, bez powiazania ani poparcia wlasciciela praw."
+      "fanMadeNotice": "Nieoficjalny projekt fanowski, bez powiazania ani poparcia wlasciciela praw.",
+      "replaceInstallNotice": "Obecna instalacja pozostanie na miejscu podczas pobierania i zostanie zastapiona dopiero po sprawdzeniu nowej wersji.",
+      "galleryPrevious": "Poprzedni element",
+      "galleryNext": "Nastepny element",
+      "galleryVideo": "Wideo",
+      "updateGame": "Aktualizuj gre"
     },
     "tr": {
       "gameInformation": "Oyun bilgileri",
@@ -440,7 +480,12 @@
       "rightsHolder": "Hak sahibi",
       "rightsNotice": "Hak bildirimi",
       "officialSource": "Resmi kaynak",
-      "fanMadeNotice": "Hak sahibinin onayi veya baglantisi olmayan resmi olmayan bir hayran projesidir."
+      "fanMadeNotice": "Hak sahibinin onayi veya baglantisi olmayan resmi olmayan bir hayran projesidir.",
+      "replaceInstallNotice": "Mevcut kurulum indirme sirasinda korunur ve yalnizca yeni surum dogrulandiktan sonra degistirilir.",
+      "galleryPrevious": "Onceki oge",
+      "galleryNext": "Sonraki oge",
+      "galleryVideo": "Video",
+      "updateGame": "Oyunu guncelle"
     },
     "ru": {
       "connecting": "Подключение...",
@@ -481,7 +526,12 @@
       "rightsHolder": "???????????????",
       "rightsNotice": "??????????? ? ??????",
       "officialSource": "??????????? ????????",
-      "fanMadeNotice": "????????????? ???-??????, ?? ????????? ? ???????????????? ? ?? ?????????? ??."
+      "fanMadeNotice": "????????????? ???-??????, ?? ????????? ? ???????????????? ? ?? ?????????? ??.",
+      "replaceInstallNotice": "??????? ?????? ?????????? ?? ????? ???????? ? ????? ???????? ?????? ????? ???????? ????? ??????.",
+      "galleryPrevious": "?????????? ????????",
+      "galleryNext": "????????? ????????",
+      "galleryVideo": "?????",
+      "updateGame": "???????? ????"
     },
     "ja": {
       "connecting": "接続中...",
@@ -522,7 +572,12 @@
       "rightsHolder": "???",
       "rightsNotice": "????????",
       "officialSource": "????",
-      "fanMadeNotice": "??????????????????????????????????"
+      "fanMadeNotice": "??????????????????????????????????",
+      "replaceInstallNotice": "????????????????????????????????????????????",
+      "galleryPrevious": "??????",
+      "galleryNext": "??????",
+      "galleryVideo": "??",
+      "updateGame": "??????"
     },
     "ko": {
       "gameInformation": "게임 정보",
@@ -571,7 +626,12 @@
       "rightsHolder": "?? ???",
       "rightsNotice": "?? ??",
       "officialSource": "?? ??",
-      "fanMadeNotice": "?? ???? ????? ??? ?? ?? ??? ? ???????."
+      "fanMadeNotice": "?? ???? ????? ??? ?? ?? ??? ? ???????.",
+      "replaceInstallNotice": "???? ??? ?? ??? ???? ? ??? ??? ??? ?????.",
+      "galleryPrevious": "?? ???",
+      "galleryNext": "?? ???",
+      "galleryVideo": "???",
+      "updateGame": "?? ????"
     },
     "zh": {
       "connecting": "正在连接...",
@@ -612,7 +672,12 @@
       "rightsHolder": "?????",
       "rightsNotice": "????",
       "officialSource": "????",
-      "fanMadeNotice": "?????????????????????????????"
+      "fanMadeNotice": "?????????????????????????????",
+      "replaceInstallNotice": "??????????????????????????",
+      "galleryPrevious": "?????",
+      "galleryNext": "?????",
+      "galleryVideo": "??",
+      "updateGame": "????"
     }
   }
 }

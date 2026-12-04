@@ -105,3 +105,23 @@ For a fangame only, add a `fan_game` object to show an original-work and rights 
 ## Catalog status values
 
 Use one of these exact values in each game's `status`: `development`, `in_development`, `pre-alpha` (or `pre_alpha`), `alpha`, `beta`, `demo`, `coming-soon`, `coming_soon`, `available`, `updating`, `maintenance`, or `unavailable`. Alpha, pre-alpha, beta, and demo builds can be installed when a download URL or package list is configured. `development` and `in_development` describe work that is not yet downloadable.
+
+
+## Game media carousel
+
+The game detail page shows a carousel with selectable thumbnails, previous/next controls, a counter, keyboard arrows, and touch swiping. The first entry in `gallery` is selected by default. Existing string entries remain supported as image paths. Video items can be direct MP4/WebM URLs or YouTube/Vimeo links. Optional `poster` supplies a video thumbnail; `title` is an accessible label. Relative paths are resolved from this site.
+
+Example: start with whichever image or trailer should appear first.
+
+"gallery": [
+  "assets/images/SS1.png",
+  { "type": "image", "url": "assets/images/SS2.png", "title": "Gameplay screenshot" },
+  { "type": "video", "url": "https://www.youtube.com/watch?v=VIDEO_ID", "poster": "assets/images/trailer-cover.webp", "title": "Official trailer" },
+  { "type": "video", "url": "https://cdn.example.com/trailer.mp4", "poster": "assets/images/trailer-cover.webp", "title": "Gameplay trailer" }
+]
+
+`image` remains the cover used by the catalog card and detail hero. `gallery` controls the media carousel separately; its first item is shown first when opening the game.
+
+## Reinstalling a game update
+
+To publish an update, change the package URL(s), hashes, sizes, and version in the catalog. When the player chooses the same install location, the launcher recognizes the game's installation manifest. It downloads and verifies the new build into a temporary folder first, then replaces the old folder after successful extraction and executable validation. If download, verification, or extraction fails, the existing install remains. The launcher refuses to replace a folder without a matching game manifest, and the game must be closed before replacement.
