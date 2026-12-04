@@ -1,0 +1,25 @@
+{
+  "catalogo_version": "1.0",
+  "fecha_actualizacion": "2026-12-04T00:45:00Z",
+  "juegos": [
+    {
+      "id": "sourth_link_ch1",
+      "nombre": "The Sourth Link — Chapter 1",
+      "descripcion": "Primer capítulo de la serie The Sourth Link. Un juego de aventura y terror desarrollado por Transdersal Studios.",
+      "genero": "Aventura / Terror",
+      "version": "0.1.0",
+      "estado": "available",
+      "fecha_lanzamiento": "2026-11-01",
+      "portada": "https://raw.githubusercontent.com/HolaPatixe/Trandersal-Games/main/assets/portada.jpg",
+      "banner": "https://raw.githubusercontent.com/HolaPatixe/Trandersal-Games/main/assets/banner.jpg",
+      "enlace_distribucion": "https://github.com/HolaPatixe/Trandersal-Games/releases/download/v0.0.1_1027bv0.1/TheSourthLink.zip",
+      "tamaño_bytes": 771199000,
+      "sha256": "",
+      "informacion_adicional": {
+        "desarrollador": "Transdersal Studios",
+        "plataforma": "Windows",
+        "requisitos_minimos": "Windows 10, 8 GB RAM, DirectX 11"
+      }
+    }
+  ]
+}
