@@ -7,20 +7,20 @@
       "description": "Una nueva historia en el universo de The Sourth Link.",
       "longDescription": "Adéntrate en una nueva historia ambientada en el universo de The Sourth Link.\n\nLa descripción completa, las características y los detalles de jugabilidad se publicarán a medida que avance el desarrollo.",
       "genre": "Terror · Aventura",
-      "status": "beta",
+      "status": "pre-alpha",
       "release": "Build de prueba · v0.0.1_1027bv0.1",
       "image": "",
       "gallery": [],
       "requirements": {
         "minimum": {
-          "os": "Por anunciar",
+          "os": "Windows 10/11",
           "processor": "Por anunciar",
           "memory": "Por anunciar",
           "graphics": "Por anunciar",
           "storage": "Por anunciar"
         },
         "recommended": {
-          "os": "Por anunciar",
+          "os": "Windows 10/11",
           "processor": "Por anunciar",
           "memory": "Por anunciar",
           "graphics": "Por anunciar",
