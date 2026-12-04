@@ -30,3 +30,12 @@ Transdersal Studios is an independent game development studio focused on creatin
 ---
 
 © 2026 Transdersal Studios. All rights reserved.
+
+
+## Launcher content
+
+- `catalogo.json` contains games, descriptions, requirements, and image paths.
+- `interfaz.json` contains translatable UI strings for 13 languages. Keep the `version` and `languages` structure; each language uses keys such as `catalogTitle`, `play`, and `requirements`.
+- `assets/images/` is for game covers and screenshots. Use relative paths such as `assets/images/cover.webp` in `image` and `gallery`, or full HTTPS URLs.
+
+The launcher first shows cached catalog and translation files, then checks GitHub Pages for updates. Images load from their URLs and Qt WebEngine keeps a local cache. Changes to HTML, CSS, or UI behavior require a new launcher build; JSON and images can be published without recompiling it.
