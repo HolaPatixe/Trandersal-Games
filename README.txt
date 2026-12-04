@@ -77,3 +77,26 @@ Example fields:
 "donations": [
   { "provider": "PayPal", "url": "https://paypal.me/YOUR_ACCOUNT" }
 ]
+
+
+## Game updates and fangame credits
+
+Add version notes to an entry's `updates` array. Use `major` for a large feature/content update, `minor` for a smaller addition or improvement, and `patch` for fixes. The launcher sorts entries by date (newest first) and shows them in the Updates tab. Keep each title and description truthful to the published build.
+
+Example (use real release information):
+
+"updates": [
+  { "type": "major", "version": "1.0.0", "date": "2026-12-04", "title": "First full release", "description": "Describe the changes included in this release." },
+  { "type": "minor", "version": "1.1.0", "date": "2026-12-18", "title": "New content", "description": "Describe the additions." },
+  { "type": "patch", "version": "1.1.1", "date": "2026-12-20", "title": "Bug fixes", "description": "Describe the fixes." }
+]
+
+For a fangame only, add a `fan_game` object to show an original-work and rights panel. Fill it with verified details and the wording approved by the relevant rights holder; do not imply permission or affiliation unless it is documented. `source_url` is optional and must be HTTPS. The panel stays hidden when the object is absent or empty.
+
+"fan_game": {
+  "original_work": "Name of the original work",
+  "original_developer": "Original developer or studio",
+  "rights_holder": "Verified rights holder",
+  "rights_notice": "Rights notice approved for publication",
+  "source_url": "https://official.example.com/rights"
+}
