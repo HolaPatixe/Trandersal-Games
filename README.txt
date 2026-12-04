@@ -39,3 +39,23 @@ Transdersal Studios is an independent game development studio focused on creatin
 - `assets/images/` is for game covers and screenshots. Use relative paths such as `assets/images/cover.webp` in `image` and `gallery`, or full HTTPS URLs.
 
 The launcher first shows cached catalog and translation files, then checks GitHub Pages for updates. Images load from their URLs and Qt WebEngine keeps a local cache. Changes to HTML, CSS, or UI behavior require a new launcher build; JSON and images can be published without recompiling it.
+
+
+## Release ZIPs larger than the upload limit
+
+Run `tools/Split-ZipForRelease.ps1 -ZipPath "C:\path\Game.zip"` to split a finished ZIP into numbered binary pieces below 2 GB. It writes a `parts-manifest.json` containing each part's exact byte size and SHA-256. Upload all pieces to the same GitHub Release.
+
+Add the part URLs to the game's `packages` array in the same `.001`, `.002`, `.003` order and copy each size and hash from the manifest. Multiple packages default to `package_mode: "split_zip"`: the launcher downloads and verifies every piece, joins them back into the original ZIP, extracts it once, verifies the configured executable, and removes temporary parts.
+
+If the URLs instead point to separate valid ZIP archives that each contain some game files, set `package_mode` to `archives`; the launcher extracts each archive into the same staging folder. Up to 100 parts are supported.
+
+
+The catalog entry uses this shape (replace the sample URLs, hashes, and sizes with the values from the manifest):
+
+"package_mode": "split_zip",
+"packages": [
+  { "url": "https://github.com/OWNER/REPO/releases/download/VERSION/Game.zip.001", "sha256": "64_HEX_CHAR_HASH_FOR_PART_001", "size_bytes": 1887436800 },
+  { "url": "https://github.com/OWNER/REPO/releases/download/VERSION/Game.zip.002", "sha256": "64_HEX_CHAR_HASH_FOR_PART_002", "size_bytes": 123456789 }
+]
+
+The final part is usually smaller. The order in the array must match the numeric suffix. Do not put each chunk under `url`; use the `packages` array.
