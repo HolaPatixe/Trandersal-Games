@@ -1,49 +1,35 @@
-﻿{
-  "games": [
-    {
-      "id": "the-sourth-link-ch1",
-      "title": "Poppy Playtime: The Sourth Link — Chapter 1",
-      "shortTitle": "THE SOURTH LINK",
-      "description": "Una nueva historia en el universo de The Sourth Link.",
-      "longDescription": "Adéntrate en una nueva historia ambientada en el universo de The Sourth Link.\n\nLa descripción completa, las características y los detalles de jugabilidad se publicarán a medida que avance el desarrollo.",
-      "genre": "Terror · Aventura",
-      "status": "development",
-      "release": "Demo próximamente",
-      "image": "",
-      "gallery": [],
-      "requirements": {
-        "minimum": { "os": "Por anunciar", "processor": "Por anunciar", "memory": "Por anunciar", "graphics": "Por anunciar", "storage": "Por anunciar" },
-        "recommended": { "os": "Por anunciar", "processor": "Por anunciar", "memory": "Por anunciar", "graphics": "Por anunciar", "storage": "Por anunciar" }
-      },
-      "url": ""
-    },
-    {
-      "id": "secret-project",
-      "title": "Proyecto secreto",
-      "shortTitle": "COMING SOON",
-      "description": "Un nuevo proyecto está en desarrollo.",
-      "longDescription": "Muy pronto compartiremos más información sobre este proyecto.",
-      "genre": "Por anunciar",
-      "status": "coming-soon",
-      "release": "Próximamente",
-      "image": "",
-      "gallery": [],
-      "requirements": { "minimum": {}, "recommended": {} },
-      "url": ""
-    },
-    {
-      "id": "another-project",
-      "title": "Otro proyecto",
-      "shortTitle": "TRANSDERSAL",
-      "description": "Más información próximamente.",
-      "longDescription": "Los detalles de este proyecto estarán disponibles próximamente.",
-      "genre": "Por anunciar",
-      "status": "development",
-      "release": "En desarrollo",
-      "image": "",
-      "gallery": [],
-      "requirements": { "minimum": {}, "recommended": {} },
-      "url": ""
-    }
-  ]
+{
+    "games":  [
+                  {
+                      "id":  "the-sourth-link-ch1",
+                      "title":  "Poppy Playtime: The Sourth Link — Chapter 1",
+                      "shortTitle":  "THE SOURTH LINK",
+                      "description":  "Una nueva historia en el universo de The Sourth Link.",
+                      "longDescription":  "Adéntrate en una nueva historia ambientada en el universo de The Sourth Link.\n\nLa descripción completa, las características y los detalles de jugabilidad se publicarán a medida que avance el desarrollo.",
+                      "genre":  "Terror · Aventura",
+                      "status":  "development",
+                      "release":  "Demo próximamente",
+                      "image":  "",
+                      "gallery":  [
+
+                                  ],
+                      "requirements":  {
+                                           "minimum":  {
+                                                           "os":  "Por anunciar",
+                                                           "processor":  "Por anunciar",
+                                                           "memory":  "Por anunciar",
+                                                           "graphics":  "Por anunciar",
+                                                           "storage":  "Por anunciar"
+                                                       },
+                                           "recommended":  {
+                                                               "os":  "Por anunciar",
+                                                               "processor":  "Por anunciar",
+                                                               "memory":  "Por anunciar",
+                                                               "graphics":  "Por anunciar",
+                                                               "storage":  "Por anunciar"
+                                                           }
+                                       },
+                      "url":  ""
+                  }
+              ]
 }
