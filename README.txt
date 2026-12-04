@@ -59,3 +59,21 @@ The catalog entry uses this shape (replace the sample URLs, hashes, and sizes wi
 ]
 
 The final part is usually smaller. The order in the array must match the numeric suffix. Do not put each chunk under `url`; use the `packages` array.
+
+
+## Per-game details
+
+Each game entry can include `developer`, `release_date`, and `updated_at`. Add game-specific links in `social_links`, for example YouTube or Discord, and donation methods in `donations`. Use HTTPS URLs; the detail page opens these links in the system browser. Empty/missing dates show as not announced, and donation buttons are hidden until a link is configured.
+
+Example fields:
+
+"developer": "Transdersal Studios",
+"release_date": "2026-12-04",
+"updated_at": "2026-12-04",
+"social_links": [
+  { "label": "YouTube", "url": "https://www.youtube.com/@Transdersal-Studios" },
+  { "label": "Discord", "url": "https://discord.gg/4wVn5mkAjd" }
+],
+"donations": [
+  { "provider": "PayPal", "url": "https://paypal.me/YOUR_ACCOUNT" }
+]

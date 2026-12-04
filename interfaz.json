@@ -164,7 +164,15 @@
       "backCatalog": "Voltar ao catálogo",
       "refresh": "Atualizar",
       "online": "Online",
-      "catalogOffline": "Offline · catálogo local"
+      "catalogOffline": "Offline · catálogo local",
+      "gameInformation": "Informações do jogo",
+      "developer": "Desenvolvedor",
+      "releaseDate": "Data de lançamento",
+      "lastUpdated": "Última atualização",
+      "socialMedia": "Redes e comunidade",
+      "donations": "Doações",
+      "donate": "Apoiar",
+      "notAnnounced": "A anunciar"
     },
     "fr": {
       "navHome": "Accueil",
@@ -197,7 +205,15 @@
       "backCatalog": "Retour au catalogue",
       "refresh": "Actualiser",
       "online": "En ligne",
-      "catalogOffline": "Hors ligne · catalogue local"
+      "catalogOffline": "Hors ligne · catalogue local",
+      "gameInformation": "Informations sur le jeu",
+      "developer": "Développeur",
+      "releaseDate": "Date de sortie",
+      "lastUpdated": "Dernière mise à jour",
+      "socialMedia": "Réseaux et communauté",
+      "donations": "Dons",
+      "donate": "Faire un don",
+      "notAnnounced": "À annoncer"
     },
     "de": {
       "navHome": "Start",
@@ -230,7 +246,15 @@
       "backCatalog": "Zurück zum Katalog",
       "refresh": "Aktualisieren",
       "online": "Online",
-      "catalogOffline": "Offline · lokaler Katalog"
+      "catalogOffline": "Offline · lokaler Katalog",
+      "gameInformation": "Spielinformationen",
+      "developer": "Entwickler",
+      "releaseDate": "Veröffentlichungsdatum",
+      "lastUpdated": "Letzte Aktualisierung",
+      "socialMedia": "Soziale Netzwerke und Community",
+      "donations": "Spenden",
+      "donate": "Unterstützen",
+      "notAnnounced": "Noch anzukündigen"
     },
     "it": {
       "navHome": "Home",
@@ -263,7 +287,15 @@
       "backCatalog": "Torna al catalogo",
       "refresh": "Aggiorna",
       "online": "Online",
-      "catalogOffline": "Offline · catalogo locale"
+      "catalogOffline": "Offline · catalogo locale",
+      "gameInformation": "Informazioni sul gioco",
+      "developer": "Sviluppatore",
+      "releaseDate": "Data di uscita",
+      "lastUpdated": "Ultimo aggiornamento",
+      "socialMedia": "Social e community",
+      "donations": "Donazioni",
+      "donate": "Fai una donazione",
+      "notAnnounced": "Da annunciare"
     },
     "nl": {
       "navHome": "Start",
@@ -296,7 +328,15 @@
       "backCatalog": "Terug naar catalogus",
       "refresh": "Vernieuwen",
       "online": "Online",
-      "catalogOffline": "Offline · lokale catalogus"
+      "catalogOffline": "Offline · lokale catalogus",
+      "gameInformation": "Spelinformatie",
+      "developer": "Ontwikkelaar",
+      "releaseDate": "Releasedatum",
+      "lastUpdated": "Laatst bijgewerkt",
+      "socialMedia": "Sociale media en community",
+      "donations": "Donaties",
+      "donate": "Steun ons",
+      "notAnnounced": "Nog niet aangekondigd"
     },
     "pl": {
       "navHome": "Start",
@@ -329,7 +369,15 @@
       "backCatalog": "Wróć do katalogu",
       "refresh": "Odśwież",
       "online": "Online",
-      "catalogOffline": "Offline · katalog lokalny"
+      "catalogOffline": "Offline · katalog lokalny",
+      "gameInformation": "Informacje o grze",
+      "developer": "Deweloper",
+      "releaseDate": "Data premiery",
+      "lastUpdated": "Ostatnia aktualizacja",
+      "socialMedia": "Media społecznościowe i społeczność",
+      "donations": "Darowizny",
+      "donate": "Wesprzyj",
+      "notAnnounced": "Do ogłoszenia"
     },
     "tr": {
       "navHome": "Ana Sayfa",
@@ -362,7 +410,15 @@
       "backCatalog": "Kataloğa dön",
       "refresh": "Yenile",
       "online": "Çevrimiçi",
-      "catalogOffline": "Çevrimdışı · yerel katalog"
+      "catalogOffline": "Çevrimdışı · yerel katalog",
+      "gameInformation": "Oyun bilgileri",
+      "developer": "Geliştirici",
+      "releaseDate": "Yayın tarihi",
+      "lastUpdated": "Son güncelleme",
+      "socialMedia": "Sosyal medya ve topluluk",
+      "donations": "Bağışlar",
+      "donate": "Destek ol",
+      "notAnnounced": "Duyurulacak"
     },
     "ru": {
       "navHome": "Главная",
@@ -395,7 +451,15 @@
       "backCatalog": "Назад в каталог",
       "refresh": "Обновить",
       "online": "В сети",
-      "catalogOffline": "Не в сети · локальный каталог"
+      "catalogOffline": "Не в сети · локальный каталог",
+      "gameInformation": "Информация об игре",
+      "developer": "Разработчик",
+      "releaseDate": "Дата выхода",
+      "lastUpdated": "Последнее обновление",
+      "socialMedia": "Соцсети и сообщество",
+      "donations": "Пожертвования",
+      "donate": "Поддержать",
+      "notAnnounced": "Будет объявлено"
     },
     "ja": {
       "navHome": "ホーム",
@@ -428,7 +492,15 @@
       "backCatalog": "カタログに戻る",
       "refresh": "更新",
       "online": "オンライン",
-      "catalogOffline": "オフライン · ローカルカタログ"
+      "catalogOffline": "オフライン · ローカルカタログ",
+      "gameInformation": "ゲーム情報",
+      "developer": "開発者",
+      "releaseDate": "発売日",
+      "lastUpdated": "最終更新日",
+      "socialMedia": "SNS・コミュニティ",
+      "donations": "寄付",
+      "donate": "支援する",
+      "notAnnounced": "未発表"
     },
     "ko": {
       "navHome": "홈",
@@ -461,7 +533,15 @@
       "backCatalog": "카탈로그로 돌아가기",
       "refresh": "새로고침",
       "online": "온라인",
-      "catalogOffline": "오프라인 · 로컬 카탈로그"
+      "catalogOffline": "오프라인 · 로컬 카탈로그",
+      "gameInformation": "게임 정보",
+      "developer": "개발자",
+      "releaseDate": "출시일",
+      "lastUpdated": "최종 업데이트",
+      "socialMedia": "소셜 및 커뮤니티",
+      "donations": "후원",
+      "donate": "후원하기",
+      "notAnnounced": "예정"
     },
     "zh": {
       "navHome": "首页",
@@ -494,7 +574,15 @@
       "backCatalog": "返回目录",
       "refresh": "刷新",
       "online": "在线",
-      "catalogOffline": "离线 · 本地目录"
+      "catalogOffline": "离线 · 本地目录",
+      "gameInformation": "游戏信息",
+      "developer": "开发者",
+      "releaseDate": "发布日期",
+      "lastUpdated": "最近更新",
+      "socialMedia": "社交媒体与社区",
+      "donations": "捐赠",
+      "donate": "支持",
+      "notAnnounced": "待定"
     }
   }
 }
