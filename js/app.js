@@ -121,7 +121,9 @@ function openGame(id) {
   if (game.url) {
     const download = document.createElement("a"); download.className = "primary-button detail-download";
     download.href = game.url; download.target = "_blank"; download.rel = "noopener noreferrer";
-    download.textContent = ["available", "released"].includes(game.status) ? "Descargar juego" : "Ver distribución";
+    download.textContent = game.status === "beta"
+      ? "Descargar versión de prueba"
+      : (["available", "released"].includes(game.status) ? "Descargar juego" : "Ver distribución");
     intro.appendChild(download);
   }
   hero.appendChild(intro); detailContent.appendChild(hero);
