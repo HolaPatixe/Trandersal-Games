@@ -100,3 +100,8 @@ For a fangame only, add a `fan_game` object to show an original-work and rights 
   "rights_notice": "Rights notice approved for publication",
   "source_url": "https://official.example.com/rights"
 }
+
+
+## Catalog status values
+
+Use one of these exact values in each game's `status`: `development`, `in_development`, `pre-alpha` (or `pre_alpha`), `alpha`, `beta`, `demo`, `coming-soon`, `coming_soon`, `available`, `updating`, `maintenance`, or `unavailable`. Alpha, pre-alpha, beta, and demo builds can be installed when a download URL or package list is configured. `development` and `in_development` describe work that is not yet downloadable.
