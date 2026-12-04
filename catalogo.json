@@ -2,18 +2,22 @@
   "games": [
     {
       "id": "the-sourth-link-ch1",
-      "title": "Poppy Playtime: The Sourth Link — Chapter 1",
+      "title": "Poppy Playtime: The Sourth Link \u2014 Chapter 1",
       "shortTitle": "THE SOURTH LINK",
       "description": "Una nueva historia en el universo de The Sourth Link.",
-      "longDescription": "Adéntrate en una nueva historia ambientada en el universo de The Sourth Link.\n\nLa descripción completa, las características y los detalles de jugabilidad se publicarán a medida que avance el desarrollo.",
-      "genre": "Terror · Aventura",
+      "longDescription": "Ad\u00e9ntrate en una nueva historia ambientada en el universo de The Sourth Link.\n\nLa descripci\u00f3n completa, las caracter\u00edsticas y los detalles de jugabilidad se publicar\u00e1n a medida que avance el desarrollo.",
+      "genre": "Terror \u00b7 Aventura",
       "status": "pre-alpha",
-      "release": "Build de prueba · v0.0.1_1027bv0.1",
+      "release": "Build de prueba \u00b7 v0.0.1_1027bv0.1",
       "image": "",
       "gallery": [
+<<<<<<< Updated upstream
         "assets/images/SS0.png",
         "assets/images/SS1.png",
         "assets/images/SS3.png",
+=======
+        "assets/images/SS0.png"
+>>>>>>> Stashed changes
       ],
       "requirements": {
         "minimum": {
@@ -50,7 +54,8 @@
           "url": "https://discord.gg/4wVn5mkAjd"
         }
       ],
-      "donations": []
+      "donations": [],
+      "updates": []
     }
   ]
 }
