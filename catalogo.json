@@ -9,15 +9,11 @@
       "genre": "Terror \u00b7 Aventura",
       "status": "pre-alpha",
       "release": "Build de prueba \u00b7 v0.0.1_1027bv0.1",
-      "image": "",
+      "image": "assets/images/SS1.png",
       "gallery": [
-<<<<<<< Updated upstream
         "assets/images/SS0.png",
         "assets/images/SS1.png",
-        "assets/images/SS3.png",
-=======
-        "assets/images/SS0.png"
->>>>>>> Stashed changes
+        "assets/images/SS3.png"
       ],
       "requirements": {
         "minimum": {
