@@ -7,7 +7,7 @@
       "description": "Una nueva historia en el universo de The Sourth Link.",
       "longDescription": "Ad\u00e9ntrate en una nueva historia ambientada en el universo de The Sourth Link.\n\nLa descripci\u00f3n completa, las caracter\u00edsticas y los detalles de jugabilidad se publicar\u00e1n a medida que avance el desarrollo.",
       "genre": "Terror \u00b7 Aventura \u00b7 Fangame",
-      "status": "pre-alpha",
+      "status": "development",
       "release": "Build de prueba \u00b7 v0.0.1_1027bv0.1",
       "image": "assets/images/SS1.png",
       "gallery": [
@@ -17,18 +17,18 @@
       ],
       "requirements": {
         "minimum": {
-          "os": "Windows 10/11",
-          "processor": "Por anunciar",
-          "memory": "Por anunciar",
-          "graphics": "Por anunciar",
-          "storage": "Por anunciar"
+          "os": "Windows 10/11 (64-bit), DirectX 12",
+          "processor": "Intel Core i3-8100 / AMD Ryzen 3 1200",
+          "memory": "8 GB de RAM",
+          "graphics": "NVIDIA GeForce GT 1030 2GB / AMD Radeon RX 550 2GB",
+          "storage": "25 GB HDD"
         },
         "recommended": {
-          "os": "Windows 10/11",
-          "processor": "Por anunciar",
-          "memory": "Por anunciar",
-          "graphics": "Por anunciar",
-          "storage": "Por anunciar"
+          "os": "Windows 10/11 (64-bit), DirectX 12",
+          "processor": "Intel Core i5-10600 / AMD Ryzen 5 2600",
+          "memory": "16 GB de RAM",
+          "graphics": "NVIDIA GeForce RTX 2060 / AMD Radeon RX 6600 XT",
+          "storage": "25 GB SSD"
         }
       },
       "url": "https://github.com/HolaPatixe/Trandersal-Games/releases/download/v0.0.1_1027bv0.1/TheSourthLink.zip",
